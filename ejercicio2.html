@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h2>2. Número par o impar</h2>
+
+    <p>El número 12 es:</p>
+
+    <p id="resultado"></p>
+
+    <script>
+        let numero = 12;
+
+        if(numero % 2 == 0){
+            document.getElementById("resultado").innerHTML = "Par";
+        }else{
+            document.getElementById("resultado").innerHTML = "Impar";
+        }
+    </script>
+</div>
+
+</body>
+</html>
